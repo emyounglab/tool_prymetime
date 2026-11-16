@@ -39,11 +39,11 @@ git clone https://github.com/emyounglab/tool_prymetime.git
 ```
 Build Docker image
 ```shell
-docker build --tag prymetimev2 prymetime
+docker build --tag prymetime tool_prymetime
 ```
 Install time is around one hour on a desktop computer.
 
-## Run Docker image with data
+## Run
 
 Mount a directory with the `-v` flag. The directory before the `:`
 must be an absolute path to a file or directory, and the directory
@@ -58,8 +58,7 @@ docker run -it --rm \
     -long /input/my_long.fastq \
     -illumina_1 /input/my_illumina_1.fastq \
     -illumina_2 /input/my_illumina_2.fastq \
-    -outdir /output/my_directory
-    -preferred_assembly short \ # indicates bacterial assembly, remove for yeast
+    -outdir /output/my_directory \n    -preferred_assembly short \ # indicates bacterial assembly, remove for yeast
     -read_type <type> \ # include if using only <long> or <short> reads or <assembly> for inputting pre-assembled genome for eng_sig identification
     -eng_sig ~/path/to/bacterial_signatures.fna \ # optional
     -ref_genome ~/path/to/output/GCF_001456255.1.fna # optional

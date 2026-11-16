@@ -1,2 +1,8 @@
 # emacs backup files
 *~
+
+data/
+output/
+__pycache__/
+.env
+*.log
