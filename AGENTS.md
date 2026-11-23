@@ -9,5 +9,3 @@ Prymetime is a de novo genome assembly pipeline for engineered yeast and bacteri
 ## Where
 - Runs on: a server or HPC, as a Docker image or a Singularity image wrapped from it; a desktop works only for small read sets. Data: none is kept in this repo.
 - Ground truth: the code in `PRYMETIME/` and the `Dockerfile`; the published paper (https://www.nature.com/articles/s41467-021-21656-9).
-
-riker: light
